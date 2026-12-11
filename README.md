@@ -1,5 +1,8 @@
 # weighted-graph
 
+[![CI](https://github.com/iwang-1/weighted-graph/actions/workflows/ci.yml/badge.svg)](https://github.com/iwang-1/weighted-graph/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 A generic weighted directed graph in Java with named vertices that carry data.
 
 ```bash
